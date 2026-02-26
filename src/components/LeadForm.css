@@ -1,0 +1,49 @@
+.lead {
+  padding: var(--section-py) 0;
+  background: var(--bg-section);
+}
+
+.lead__inner {
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.lead__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lead__form input,
+.lead__form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  color: var(--text-heading);
+  background: var(--bg-primary);
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.lead__form input:focus,
+.lead__form textarea:focus {
+  border-color: var(--text-body);
+}
+
+.lead__form input::placeholder,
+.lead__form textarea::placeholder {
+  color: #bbb;
+}
+
+.lead__form textarea {
+  resize: vertical;
+}
+
+.lead__form .btn-primary {
+  align-self: center;
+  min-width: 180px;
+}

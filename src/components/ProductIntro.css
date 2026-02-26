@@ -1,0 +1,27 @@
+.product-intro {
+  padding: var(--section-py) 0;
+  background: var(--bg-section);
+}
+
+.product-intro__inner {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.product-intro__heading {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 600;
+  color: var(--text-heading);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.product-intro__text {
+  font-size: 0.92rem;
+  color: var(--text-body);
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
